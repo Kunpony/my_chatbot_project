@@ -1,8 +1,0 @@
-streamlit
-pythainlp
-sentence-transformers
-scikit-learn
-langchain
-langchain-ollama
-numpy
-torch
